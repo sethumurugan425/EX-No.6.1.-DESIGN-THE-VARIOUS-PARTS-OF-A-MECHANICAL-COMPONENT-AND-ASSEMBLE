@@ -1,68 +1,68 @@
-# EX-No.6.1. DESIGN THE VARIOUS PARTS OF A MECHANICAL COMPONENT AND ASSEMBLE
+# Experiment 6.1: Fusion 360 Mechanical Assembly
 
-## DATE:
+## AIM
 
-## AIM: 
-To Design the various parts of a mechanical component and assemble it using a bottom-up approach then convert it into the orthographic view
+To design the parts of a mechanical component and assemble them using a bottom-up approach in orthographic view.
 
-## REQUIREMENTS: 
-1. Autodesk fusion 360
+## REQUIREMENTS
+
+1. Autodesk Fusion 360
 2. Windows 10
-3. 4 GB of RAM (integrated graphics recommend 6 GB or more)
-4. 2.5 Mbps or faster download; 500 Kbps or faster upload 
+3. 16 GB of RAM (integrated graphics with 2 GB or more recommended)
+4. Download speed of 2.5 Mbps or faster; upload speed of 500 Kbps or faster
 
-## COMMANDS USED:
-### Align: 
-The Align tool allows you to align, distribute or organize selected elements, annotations, tags and text along the axis you specify. Furthermore, the Arrange feature will automatically neatly place your tags around the current view.
-The Align plug-in for Autodesk® Revit® can help to save time while producing complex drawings with large sets of annotation.
-Just select a few elements and the Align tool will sort them for you.
+## PROCEDURE
 
-### Derive:
-Insert design elements such as Components, Bodies, Sketches, Work geometry, Flat patterns or parameters from another design.
-The inserted elements update with changes to the original design
+1. In **Document Settings**, switch the design type from **Part Design** to **Hybrid Design** to organize the work into components.
+ <img width="376" height="207" alt="image_01" src="https://github.com/user-attachments/assets/336c6109-0164-4153-84af-6d99ed3ec913" />
+<img width="316" height="168" alt="image_02" src="https://github.com/user-attachments/assets/81bb0947-4e8d-4a4b-8c38-fa7166ace0d8" />
 
-### Move: Moves the selected face, body, sketch, or construction geometry a specified distance or angle.
-Select the objects to modify then specify the distance or angle. Use set pivot to reposition the manipulator
+3. Create a sketch on the XY plane and outline an octagonal base. Set the top horizontal edge to 15.98 mm, bottom edge to 22.00 mm, side vertical edges to 30.30 mm, top slanted edges to 18.85 mm, and bottom slanted edges to 20.00 mm. Set the top and bottom vertical offsets to 14.10 mm and 17.60 mm.
+4. Add six circles, each 3.00 mm in diameter. Position the top pair 2.75 mm from the vertical centreline and 14.00 mm down from the top edge; the middle pair 7.00 mm inward from the sides and 10.30 mm below the upper corners; and the bottom pair 5.00 mm above the bottom edge. Add a 17.00 mm diameter circle with its centre 13.00 mm from the right vertical edge.
+ <img width="625" height="752" alt="image_03" src="https://github.com/user-attachments/assets/8e318f5f-2106-4ec4-87ed-f5beefa16f5c" />
 
-## PROCEDURE:
-### STEP 1: 
- Identifying the given model.
+6. Extrude the base by 3 mm as a **New Component**, name it **Base**, and apply a red appearance.
+ <img width="550" height="440" alt="image_04" src="https://github.com/user-attachments/assets/0f4edc00-656a-430c-ac0f-0536e63ce29e" />
 
-### STEP 2: Importing the components.
-Firstly, we import all the necessary parts into the assembly project. Here, we use Finger, gear linkage, Secondary Linkage, Base. For, Importing the components into the project, we use the insert derive option in the Insert>Insert Derive.
+8. Hide Base. Open **Utilities → Add-Ins → Scripts**, run the Spur Gear script, and enter: Gear Module 1.125 mm, Gear Thickness 3 mm, Root Fillet Radius 0.1 mm, and Hole Diameter 3 mm.
+<img width="302" height="150" alt="image_05" src="https://github.com/user-attachments/assets/84aa16e5-9204-494d-b7a0-d90bc597af95" />
+<img width="272" height="291" alt="image_06" src="https://github.com/user-attachments/assets/20ce5b00-de9a-4396-9738-e19fd9f4579f" />
 
-### STEP 3: 
-We place the base model onto the X-Y plane.
+10. Sketch on the spur gear face. Draw a centre-to-centre slot with an overall length of 31 mm and 8 mm diameter end circles, then add a 3 mm diameter circle at the other end.
+    <img width="313" height="488" alt="image_07" src="https://github.com/user-attachments/assets/cefaf50b-5082-48b5-b513-7290ad26a738" />
 
-### STEP 4: Aligning the components
-Then we align the imported, Gear linkage model, in its respective slot of the base.
-For aligning the component onto the base, we use the align option, available in Modify>Align.
-For aligning the component onto the base, we first select the “from” coordinates then we select the “To” coordinates in the given base model. At first, the model might not align properly, so, we use the flip option to bring the component to the desired position.
+12. Finish the sketch and extrude the profile by 3 mm using **Join**. Apply a green appearance to the gear.
+<img width="262" height="452" alt="image_08" src="https://github.com/user-attachments/assets/8f00ff4d-40a7-43e4-80de-286faf39ea4e" />
 
-### STEP 5: 
-We follow the same steps for aligning the components onto their respective      slots on the base component.
+14. Use **Move/Copy** to rotate the gear by 90° so it lies flat on the XY plane.
+ <img width="281" height="225" alt="image_09" src="https://github.com/user-attachments/assets/c609687c-3c2d-4362-b05d-a143f4232b41" />
 
-### Note: 
-If the components do not fit properly into the slots, it can be moved into the slot using the Move option.
+16. Hide the active components and sketch a rod profile with a 3 mm inner diameter, 7 mm outer diameter, and total length of 31 mm.
+  <img width="912" height="307" alt="image_10" src="https://github.com/user-attachments/assets/019e782b-43eb-4b8e-a406-ad4b05331efe" />
 
-## INPUT: 
+18.  Extrude it by 3 mm as a **New Component** and apply a blue appearance.
+ <img width="255" height="173" alt="image_11" src="https://github.com/user-attachments/assets/bd6a6e09-43cd-449a-b005-fdf4ad90fb60" />
 
-#### LINKAGE
-![image](https://user-images.githubusercontent.com/113594316/199413513-8fa5b9db-0546-49d0-ad4c-230b22984d3c.png)
+20. Hide the rod, create a new sketch, and draw the clamp profile using the required dimensions. 
+ <img width="857" height="532" alt="image_12" src="https://github.com/user-attachments/assets/fcf779d5-8296-4de3-b003-91d68fd5ae86" />
+Finish the sketch and apply a yellow appearance to the clamp.
+<img width="518" height="282" alt="image_13" src="https://github.com/user-attachments/assets/227c71d4-418f-43e8-b9c2-3df9f9d6129f" />
 
-#### BASE PLATE  
-![image](https://user-images.githubusercontent.com/113594316/199413545-3b2fd515-6e27-4d28-9da3-c9ce20cb2a42.png)
+22. Duplicate each component except Base by copying and pasting it in the browser tree.
+ <img width="702" height="365" alt="image_14" src="https://github.com/user-attachments/assets/786ffe14-481b-447c-ab8a-c5f184ed90cb" />
 
-#### GEAR LINKAGE
-![image](https://user-images.githubusercontent.com/113594316/199413566-05708531-fc78-44c9-ab98-4f8a9066d318.png)
+24. Go to **Assemble → Joint** and connect each component to Base. Set the joint type to **Revolute** to allow rotational movement.
+<img width="258" height="456" alt="image_15" src="https://github.com/user-attachments/assets/761a420a-32be-4974-b056-6632a20c31fc" />
 
-#### FINGER
-![image](https://user-images.githubusercontent.com/113594316/199413594-5de9578e-5800-4e69-8c76-6a5749e31805.png)
+## SKETCHES AND OUTPUT
+<img width="605" height="475" alt="image_16" src="https://github.com/user-attachments/assets/87d39098-d3b8-44ea-8fbf-2358ef920eee" />
 
-#### ASSEMBLED VIEW
-![image](https://user-images.githubusercontent.com/113594316/199413636-df0a61ce-964f-490d-9a16-e5986ebbf403.png)
+<img width="905" height="645" alt="image_17" src="https://github.com/user-attachments/assets/57a22d16-d37f-4fb3-8e62-8ffff6b2e70e" />
 
-## OUTPUT:
+<img width="960" height="255" alt="image_18" src="https://github.com/user-attachments/assets/bb5a8903-99d3-43d5-9cf9-c69584e4cc17" />
 
-## RESULT:
-Thus, a design of various parts of a mechanical component and assemble it using a bottom-up approach in orthographic view has been done
+
+## RESULT
+
+The mechanical parts were designed and assembled using a bottom-up approach in orthographic view.
+
